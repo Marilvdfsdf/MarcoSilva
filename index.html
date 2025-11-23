@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Empreiteira Deluxe Home Design Ltda - Premium nonresidential construction and renovation in São Paulo. Led by Marco Antonio Rocha Vitalino Da Silva.">
+    <title>DELUXE HOME DESIGN | Premium Construction</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================
+           1. VARIABLES & RESET
+           ========================================= */
+        :root {
+            --primary-gold: #D4AF37;        /* Champagne Gold - Luxury */
+            --primary-black: #212529;       /* Deep Black - Professionalism */
+            --secondary-gray: #6c757d;      /* Muted Text */
+            --bg-offwhite: #f8f9fa;         /* Clean Background */
+            --white: #ffffff;
+            --container-width: 1150px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            color: var(--primary-black);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-black);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        a { text-decoration: none; transition: 0.3s; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
+
+        /* =========================================
+           2. UTILITIES
+           ========================================= */
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .text-center { text-align: center; }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-header span {
+            display: block;
+            color: var(--primary-gold);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .section-header h2 {
+            font-size: 2.8rem;
+            font-weight: 700;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 45px;
+            background-color: var(--primary-gold);
+            color: var(--white);
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            border: 1px solid var(--primary-gold);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--primary-gold);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1px solid var(--white);
+            color: var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary-black);
+        }
+
+        /* =========================================
+           3. HEADER
+           ========================================= */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 90px;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-black);
+            line-height: 1;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: var(--primary-gold);
+            font-style: italic;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+        }
+
+        .nav-links a {
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            color: var(--primary-black);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-gold);
+        }
+
+        /* =========================================
+           4. HERO SECTION
+           ========================================= */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)),
+                        url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); /* High-end Interior/Build */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            margin-top: 90px;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 0 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 4.5rem;
+            color: var(--white);
+            margin-bottom: 25px;
+            line-height: 1.1;
+        }
+
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            font-weight: 300;
+            color: #f8f9fa;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* =========================================
+           5. ABOUT US
+           ========================================= */
+        .about {
+            background-color: var(--white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+
+        .about-text p {
+            margin-bottom: 25px;
+            font-size: 1.05rem;
+            color: var(--secondary-gray);
+        }
+
+        .principal-box {
+            margin-top: 40px;
+            padding: 25px;
+            background-color: var(--bg-offwhite);
+            border-left: 5px solid var(--primary-gold);
+        }
+
+        .principal-box h4 {
+            margin-bottom: 5px;
+            font-size: 1.2rem;
+        }
+
+        .principal-box span {
+            font-family: 'Lato', sans-serif;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--primary-gold);
+        }
+
+        .about-img {
+            position: relative;
+        }
+
+        .about-img img {
+            box-shadow: 30px 30px 0 var(--bg-offwhite);
+        }
+
+        /* =========================================
+           6. SERVICES
+           ========================================= */
+        .services {
+            background-color: var(--bg-offwhite);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 50px 35px;
+            border: 1px solid #eee;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: var(--primary-gold);
+            transform: scaleX(0);
+            transition: 0.3s;
+            transform-origin: left;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .icon-wrapper {
+            font-size: 2.5rem;
+            color: var(--primary-black);
+            margin-bottom: 25px;
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            font-size: 0.95rem;
+            color: var(--secondary-gray);
+        }
+
+        /* =========================================
+           7. ADVANTAGES
+           ========================================= */
+        .advantages {
+            background-color: var(--primary-black);
+            color: var(--white);
+        }
+
+        .advantages .section-header h2 { color: var(--white); }
+        .advantages .section-header span { color: var(--primary-gold); }
+
+        .adv-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 60px;
+        }
+
+        .adv-item {
+            text-align: center;
+            padding: 30px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .adv-item h4 {
+            color: var(--primary-gold);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .adv-item p {
+            color: #adb5bd;
+            font-weight: 300;
+        }
+
+        /* =========================================
+           8. PROCESS
+           ========================================= */
+        .process {
+            background-color: var(--white);
+        }
+
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 60px;
+            position: relative;
+        }
+
+        .process-steps::after {
+            content: '';
+            position: absolute;
+            top: 25px;
+            left: 10%;
+            right: 10%;
+            height: 1px;
+            background: #ddd;
+            z-index: 0;
+        }
+
+        .step {
+            position: relative;
+            z-index: 1;
+            background: var(--white);
+            padding: 0 20px;
+            width: 30%;
+            text-align: center;
+        }
+
+        .step-num {
+            width: 50px;
+            height: 50px;
+            background: var(--white);
+            border: 2px solid var(--primary-gold);
+            color: var(--primary-black);
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-style: italic;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+        }
+
+        /* =========================================
+           9. CONTACT FORM
+           ========================================= */
+        .contact {
+            background-color: var(--bg-offwhite);
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            background: var(--white);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.05);
+        }
+
+        .contact-info {
+            background-color: var(--primary-black);
+            color: var(--white);
+            padding: 60px;
+        }
+
+        .contact-info h3 {
+            color: var(--white);
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+        }
+
+        .info-group {
+            margin-bottom: 35px;
+        }
+
+        .info-group span {
+            display: block;
+            font-family: 'Lato', sans-serif;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--primary-gold);
+            margin-bottom: 8px;
+        }
+
+        .info-group p {
+            font-size: 1.1rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .contact-form {
+            padding: 60px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #e9ecef;
+            background: #fcfcfc;
+            font-family: 'Lato', sans-serif;
+            font-size: 1rem;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+            background: var(--white);
+        }
+
+        textarea.form-control {
+            height: 150px;
+            resize: none;
+        }
+
+        .btn-submit {
+            width: 100%;
+            border: none;
+        }
+
+        /* =========================================
+           10. FOOTER
+           ========================================= */
+        footer {
+            background-color: #1a1a1a;
+            color: #6c757d;
+            padding: 60px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .footer-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--white);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 992px) {
+            .hero-content h1 { font-size: 3.5rem; }
+            .about-grid, .services-grid, .adv-grid, .contact-wrapper { grid-template-columns: 1fr; }
+            .process-steps { flex-direction: column; gap: 40px; }
+            .process-steps::after { display: none; }
+            .step { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <div class="logo">DELUXE <span>HOME DESIGN</span></div>
+            <nav class="nav-links">
+                <a href="#about">Company</a>
+                <a href="#services">Services</a>
+                <a href="#process">Process</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Construction Refined.<br>Excellence Delivered.</h1>
+            <p>Empreiteira Deluxe Home Design Ltda offers premium nonresidential construction and boutique renovation services in São Paulo. Where solid engineering meets luxury standards.</p>
+            <a href="#contact" class="btn btn-outline">Consult Our Team</a>
+        </div>
+    </section>
+
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <div class="section-header" style="text-align: left; margin: 0 0 30px 0;">
+                        <span>Who We Are</span>
+                        <h2>The Deluxe Standard</h2>
+                    </div>
+                    <p>Empreiteira Deluxe Home Design Ltda is a distinguished construction firm based in São Paulo, dedicated to the nonresidential sector. While our name evokes "Home Design," our expertise lies in bringing residential-level finish and attention to detail into commercial and industrial projects.</p>
+                    <p>Under the visionary leadership of Marco Antonio Rocha Vitalino Da Silva, we have redefined what an "Empreiteira" (Contractor) can be. We blend heavy construction capabilities with a refined aesthetic touch, suitable for high-end retail spaces, offices, and boutique developments.</p>
+                    <p>We believe that every structure should be a masterpiece of function and form, delivered with white-glove service and rigorous project management.</p>
+                    
+                    <div class="principal-box">
+                        <h4>Marco Antonio Rocha Vitalino Da Silva</h4>
+                        <span>Key Principal & Director</span>
+                    </div>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxury Construction Design">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span>What We Do</span>
+                <h2>Our Expertise</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-wrapper">&#9874;</div> <h3>Premium Construction</h3>
+                    <p>Execution of high-end nonresidential buildings. We manage ground-up construction for commercial spaces that require superior build quality and structural integrity.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-wrapper">&#127968;</div> <h3>Design Renovation</h3>
+                    <p>Transformation of existing structures. We specialize in "Reforma" projects that modernize commercial properties, infusing them with contemporary design elements.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-wrapper">&#128203;</div> <h3>Project Management</h3>
+                    <p>Turnkey oversight of your build. From permitting to final finishes, we handle the logistics of construction so you can focus on your business.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span style="color: var(--primary-gold);">Why Choose Us</span>
+                <h2 style="color: var(--white);">The Deluxe Difference</h2>
+            </div>
+            <div class="adv-grid">
+                <div class="adv-item">
+                    <h4>Quality First</h4>
+                    <p>We use only premium materials and skilled labor. Our "Deluxe" promise means no corners are cut, ensuring longevity and aesthetic appeal.</p>
+                </div>
+                <div class="adv-item">
+                    <h4>São Paulo Expertise</h4>
+                    <p>Based locally, we navigate the complexities of São Paulo's construction regulations and logistics with ease, keeping your project on schedule.</p>
+                </div>
+                <div class="adv-item">
+                    <h4>Design-Build Focus</h4>
+                    <p>By integrating construction with design principles, we ensure that the structural reality matches the architectural vision perfectly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="process section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span>Workflow</span>
+                <h2>Our Approach</h2>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-num">I</div>
+                    <h3>Consultation</h3>
+                    <p>We meet to understand your vision and assess the site requirements in São Paulo.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">II</div>
+                    <h3>Planning</h3>
+                    <p>Our team develops a detailed technical plan and budget, focusing on high-quality execution.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">III</div>
+                    <h3>Construction</h3>
+                    <p>We build with precision, maintaining a clean and safe site until final handover.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Let's Build Something Exceptional.</h3>
+                    <p style="color: #adb5bd; margin-bottom: 30px;">Ready to elevate your space? Contact Empreiteira Deluxe today for a consultation.</p>
+                    
+                    <div class="info-group">
+                        <span>Location</span>
+                        <p>São Paulo, SP<br>Brazil</p>
+                    </div>
+                    <div class="info-group">
+                        <span>Email</span>
+                        <p>info@empreiteiradeluxehomedesign.info</p>
+                    </div>
+                    <div class="info-group">
+                        <span>Principal</span>
+                        <p>Marco Antonio Rocha Vitalino Da Silva</p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Service (e.g. Renovation, New Build)">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-submit">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-brand" style="font-family: 'Playfair Display', serif; font-size: 1.5rem; color: #fff; margin-bottom: 10px;">DELUXE HOME DESIGN</div>
+            <p>&copy; 2023 Empreiteira Deluxe Home Design Ltda. All Rights Reserved.</p>
+            <p style="margin-top: 10px; opacity: 0.6;">São Paulo, Brazil | info@empreiteiradeluxehomedesign.info</p>
+        </div>
+    </footer>
+
+</body>
+</html>
